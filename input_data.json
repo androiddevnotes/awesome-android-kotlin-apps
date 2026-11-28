@@ -11,6 +11,10 @@
       },
       {
         "github_url": "https://github.com/a914-gowtham/RickNMortyCompose"
+      },
+      {
+        "github_url": "https://github.com/chongyangzhang92-hub/Sol-Next",
+        "stack": "Jetpack Compose, Material3, Coroutines, Rust 2024 JNI, ARM64 Assembly, Vulkan Compute, NNAPI, Sherpa-ONNX (Matcha-TTS), OkHttp/HTTP3, VirtualDisplay, MCP Server, JUnit"
       }
     ]
   },
