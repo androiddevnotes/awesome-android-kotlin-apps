@@ -11,6 +11,10 @@
       },
       {
         "github_url": "https://github.com/a914-gowtham/RickNMortyCompose"
+      },
+      {
+        "github_url": "https://github.com/Dr-SuBZeRo/WalletQ",
+        "stack": "Kotlin, Jetpack Compose, Material 3, MVVM, Clean Architecture, Dagger Hilt, Room, DataStore, Coroutines, Flow, JUnit"
       }
     ]
   },
