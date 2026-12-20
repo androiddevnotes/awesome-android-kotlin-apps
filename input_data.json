@@ -11,6 +11,10 @@
       },
       {
         "github_url": "https://github.com/a914-gowtham/RickNMortyCompose"
+      },
+      {
+        "github_url": "https://github.com/mohnish-ydv/mohnish-island",
+        "stack": "Kotlin, Jetpack Compose"
       }
     ]
   },
