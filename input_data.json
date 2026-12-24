@@ -7,6 +7,14 @@
         "github_url": "https://github.com/androiddevnotes/awesome-jetpack-compose-android-apps"
       },
       {
+        "github_url": "https://github.com/saha-likhon/Nabbo",
+        "stack": "Kotlin, Jetpack Compose, Material 3"
+      },
+      {
+        "github_url": "https://github.com/saha-likhon/VEXON-MUSIC",
+        "stack": "Kotlin, Jetpack Compose, Media3, Room"
+      },
+      {
         "github_url": "https://github.com/prsahuh/DICE_ROLL_APP"
       },
       {
@@ -588,6 +596,10 @@
     "key": "$OTHER_REPOS",
     "pattern": "Other",
     "projects": [
+      {
+        "github_url": "https://github.com/saha-likhon/Nokshi-Keyboard",
+        "stack": "Kotlin, Android Input Method"
+      },
       {
         "github_url": "https://github.com/shadowsocks/shadowsocks-android",
         "stack": "Testing, Room,  Firebase Ads, WorkManager"
