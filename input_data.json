@@ -11,6 +11,10 @@
       },
       {
         "github_url": "https://github.com/a914-gowtham/RickNMortyCompose"
+      },
+      {
+        "github_url": "https://github.com/jubayer00j/SameBeat",
+        "stack": "Jetpack Compose, MVVM, Coroutines + StateFlow, Media3 ExoPlayer, Firebase Realtime Database, Room"
       }
     ]
   },
